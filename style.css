@@ -63,3 +63,14 @@ footer {
   margin: 0 0 10px;
   color: #8e44ad;
 }
+.tarjeta img {
+  transition: transform 0.3s ease;
+}
+
+.tarjeta:hover img {
+  transform: scale(1.05);
+}
+.tarjeta .info p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
